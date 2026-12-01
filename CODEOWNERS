@@ -121,7 +121,7 @@
 /task/verify-source @arewm @ralphbean
 
 # renovate groupName=ko-builder
-/task/ko-oci-ta @ggallen @vdemeester @arewm @skoved @rh-hemartin @maruiz93
+/task/ko-oci-ta @ggallen @vdemeester @arewm @skoved @rh-hemartin @maruiz93 @mafh314 @olegbet
 
 # renovate groupName=package-operator
 /task/package-operator-package        @eqrx @erdii @pbabic-redhat
